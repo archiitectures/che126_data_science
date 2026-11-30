@@ -1,0 +1,22 @@
+polymer,temperature_C,sigmoid_kpi,normalized_mse_kpi,properties,property_count,observation_count,observation_counts_by_property,coverage
+PE,23.0,0.004469881662017507,0.004455050593783714,porosity,1,8,"{""porosity"": 8}",partial
+PE,25.0,0.30963411011633146,0.27530553080886006,porosity;tensile_strength,2,14,"{""porosity"": 2, ""tensile_strength"": 12}",partial
+PE,35.0,0.1151686679919248,0.1073455482351677,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
+PE,45.0,0.11977602651529462,0.11136122383116276,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
+PE,55.0,0.12338616411923234,0.1144928334332399,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
+PE,65.0,0.12846341314610868,0.11887640834006319,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
+PE,75.0,0.13338276365961382,0.12310485626821958,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
+PE,85.0,0.13795963347504947,0.12701929996595185,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
+PE,90.0,0.3480048210982323,0.30784612271445383,tensile_strength,1,12,"{""tensile_strength"": 12}",partial
+PE,100.0,0.14888858546180603,0.13676570221332487,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
+PE,110.0,0.15505655875687852,0.14212869042660112,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
+PE,120.0,0.16611648853511546,0.15242379514412716,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
+PE,130.0,0.6395293778134916,0.570199167220198,porosity;tensile_strength,2,25,"{""porosity"": 13, ""tensile_strength"": 12}",partial
+PE,140.0,0.5756114391082947,0.5157071839687433,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
+PE,150.0,0.5690463784820577,0.5104800849754378,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
+PE,160.0,0.7792408819837907,0.6910905250117285,porosity;tensile_strength,2,15,"{""porosity"": 3, ""tensile_strength"": 12}",partial
+PE,170.0,0.3980752215736896,0.35564895688490755,porosity,1,3,"{""porosity"": 3}",partial
+PE,180.0,0.397006620666144,0.35477692641529,porosity,1,3,"{""porosity"": 3}",partial
+PE/PP,23.0,0.020878392181403967,0.020299933159487242,porosity,1,41,"{""porosity"": 41}",partial
+PE/PP,25.0,0.04631112006290889,0.045122613840533815,porosity,1,8,"{""porosity"": 8}",partial
+PP,23.0,0.06266495225068434,0.060602760534067976,porosity,1,39,"{""porosity"": 39}",partial
