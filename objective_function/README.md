@@ -64,12 +64,32 @@ column for these extracted values, so uncertainty remains blank. Convergence
 and validity verdicts are not independently calculated here. Mechanical response
 is rate-dependent and simulation geometry differs from a separator test.
 
-## Reference-deviation notebook and temperature KPIs
+## Temperature KPI notebook
 
-Run all cells in objective_function.ipynb with NumPy and Matplotlib. The original eight signed-deviation panels retain their reference lists. Two new panels show equal-weight sums of mean property penalties per polymer and exact temperature; specimens/protocols are pooled. Lines break when property coverage changes. These descriptive comparisons are not verified compliance verdicts.
+The two KPIs measure temperature stability across eight properties. Each matched series uses its mean at 25 °C when available and its mean at the lowest measured temperature otherwise. The input is absolute departure from that mean divided by a positive sample SD. Use the reference replicate SD first, then the spread of same-polymer series means at the same reference temperature, then pooled within-temperature replicate spread. The penalty CSV records the reference temperature, SD and SD source. Series without a positive scale are logged as exclusions. The transforms are tanh(d)^2 and d²/(1+d²). Property means are combined with fixed weights: 26⅔% each for thermal shrinkage, tensile strength, and puncture force and 4% each for the other five properties. Full coverage ranges from 0 to 1. Partial material totals retain the fixed weights, with available weight reported separately.
 
-Edit RULES and EXCLUSIONS in the calculation cell. Tensile uses >=98 MPa; porosity accepts 40–60%. Density lacks PE subclass, shrinkage lacks duration, surface tension/compressibility have incompatible references, and thermal expansion lacks a numeric reference. These are excluded. Puncture has no measurements. Axis summary rows are excluded when component rows exist.
+The reference panels retain the separate engineering limits for tensile, density, porosity and shrinkage. The other panels show percent change from the matched reference. The temperature-stability KPI keeps crystalline tensile, measured-state porosity, PE density, and custom experimental shrinkage as its eligible cohorts. The main dataset is separate.
 
-Fractional violation d is absolute target error/abs(target), range violation divided by abs(range midpoint), or one-sided inequality violation/abs(threshold). Compliant points score zero. Sigmoid penalty is tanh(d)^2; bounded squared-error penalty is d^2/(1+d^2). Both lie in [0,1]; their equal-property sum lies in [0,N]. No dataset-dependent scaling or temperature interpolation is used. Missing properties are not assigned zero scores. Compare only matching coverage and recognize pooling of incompatible experimental protocols.
+The plots and grid CSVs use the union of measured temperatures. At missing temperatures each property and polymer holds its most recent measured score, or its first measured score before its observed range. Series without observations stay unavailable. Open markers identify estimates. The original KPI CSV retains measured-only scores. Shaded bands describe sample spread and total bands combine property spreads in quadrature. This assumes zero covariance and is approximate, especially for density and derived expansion, which share inputs.
 
-Outputs: data/reference_deviations.csv, reference_penalties.csv (observation provenance), reference_exclusions.csv (reasons), and reference_kpi.csv (both scores, property and observation counts). The reference_kpi.csv schema replaces the old mean-absolute-deviation KPI. PDF/PNG are saved under visualizations/figures/requirement_percent_differences.*. Inline assertions cover scoring boundaries, monotonicity, invalid rules and score bounds.
+Outputs are the reference deviations, penalties, exclusions and KPI CSVs in `objective_function/data`, plus the PDF and PNG in `visualizations/figures`.
+
+Thermal expansion holds the last measured contribution across missing grid temperatures. Single-temperature simulation series are excluded from expansion scoring because their self-reference does not establish stability.
+
+Contribution curves use a Gaussian kernel with σ = 10 °C over measured temperature means for display. Grid gaps hold the most recent smoothed mean (or the first before the measured range). Plotted totals sum the displayed contributions. CSVs retain unsmoothed scores, and the bands keep their observed SD widths around the smoothed curves.
+
+### Recalculate from a fresh checkout
+
+With Python 3.12, run from the repository root:
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r objective_function/requirements.txt
+.venv/bin/python objective_function/recalculate.py
+```
+
+The recalculation uses the committed `objective_function/data/properties.csv`
+and the two `data/paired_shrinkage*.csv` files. It writes the score tables,
+the reference panels, and the PE and PP comparison figures. To rebuild
+`properties.csv` first from the committed upstream snapshot and collected
+dataset, run `.venv/bin/python objective_function/collect_properties.py --offline`.

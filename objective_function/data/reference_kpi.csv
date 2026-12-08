@@ -1,22 +1,59 @@
-polymer,temperature_C,sigmoid_kpi,normalized_mse_kpi,properties,property_count,observation_count,observation_counts_by_property,coverage
-PE,23.0,0.004469881662017507,0.004455050593783714,porosity,1,8,"{""porosity"": 8}",partial
-PE,25.0,0.30963411011633146,0.27530553080886006,porosity;tensile_strength,2,14,"{""porosity"": 2, ""tensile_strength"": 12}",partial
-PE,35.0,0.1151686679919248,0.1073455482351677,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
-PE,45.0,0.11977602651529462,0.11136122383116276,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
-PE,55.0,0.12338616411923234,0.1144928334332399,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
-PE,65.0,0.12846341314610868,0.11887640834006319,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
-PE,75.0,0.13338276365961382,0.12310485626821958,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
-PE,85.0,0.13795963347504947,0.12701929996595185,tensile_strength,1,4,"{""tensile_strength"": 4}",partial
-PE,90.0,0.3480048210982323,0.30784612271445383,tensile_strength,1,12,"{""tensile_strength"": 12}",partial
-PE,100.0,0.14888858546180603,0.13676570221332487,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
-PE,110.0,0.15505655875687852,0.14212869042660112,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
-PE,120.0,0.16611648853511546,0.15242379514412716,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
-PE,130.0,0.6395293778134916,0.570199167220198,porosity;tensile_strength,2,25,"{""porosity"": 13, ""tensile_strength"": 12}",partial
-PE,140.0,0.5756114391082947,0.5157071839687433,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
-PE,150.0,0.5690463784820577,0.5104800849754378,porosity;tensile_strength,2,7,"{""porosity"": 3, ""tensile_strength"": 4}",partial
-PE,160.0,0.7792408819837907,0.6910905250117285,porosity;tensile_strength,2,15,"{""porosity"": 3, ""tensile_strength"": 12}",partial
-PE,170.0,0.3980752215736896,0.35564895688490755,porosity,1,3,"{""porosity"": 3}",partial
-PE,180.0,0.397006620666144,0.35477692641529,porosity,1,3,"{""porosity"": 3}",partial
-PE/PP,23.0,0.020878392181403967,0.020299933159487242,porosity,1,41,"{""porosity"": 41}",partial
-PE/PP,25.0,0.04631112006290889,0.045122613840533815,porosity,1,8,"{""porosity"": 8}",partial
-PP,23.0,0.06266495225068434,0.060602760534067976,porosity,1,39,"{""porosity"": 39}",partial
+polymer,temperature_C,sigmoid_kpi,normalized_mse_kpi,properties,property_count,weight_coverage,observation_count,observation_counts_by_property,coverage
+IPP,25.0,0.0,0.0,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,35.0,0.0515562306267567,0.04508256272971015,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,45.0,0.0352291777855434,0.03096969904512014,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,50.231,0.0008045631835002004,0.0007992263953394116,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+IPP,55.0,0.06067279656813736,0.05356157763265885,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,65.0,0.07995146617804649,0.07212615795951496,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,75.0,0.07664329353385436,0.0691118599957509,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,75.463,0.002687770629758417,0.0026296903642417145,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+IPP,85.0,0.08833109351888155,0.08005495025887903,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,90.0,0.08563629887048453,0.0802507406117206,compressibility;surface_tension;thermal_expansion,3,0.12,10,"{""compressibility"": 4, ""surface_tension"": 2, ""thermal_expansion"": 4}",partial
+IPP,100.0,0.07993118071435067,0.07612977383939258,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,100.694,7.399424741890911e-05,7.394866617226765e-05,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+IPP,110.0,0.110075396629211,0.10231732678470701,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,120.0,0.08384363943847668,0.0820873555933851,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,125.925,0.011016460261363279,0.010145137293049642,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+IPP,130.0,0.08655053074162836,0.08455118607413506,compressibility;surface_tension;thermal_expansion,3,0.12,10,"{""compressibility"": 4, ""surface_tension"": 2, ""thermal_expansion"": 4}",partial
+IPP,140.0,0.08746240968930401,0.08514769177771095,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,150.0,0.08754207161118804,0.08596131289041677,compressibility;surface_tension;thermal_expansion,3,0.12,5,"{""compressibility"": 2, ""surface_tension"": 1, ""thermal_expansion"": 2}",partial
+IPP,151.156,0.014596801498928377,0.013143171354665228,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+IPP,160.0,0.1082737609231576,0.10315231059915572,compressibility;surface_tension;thermal_expansion,3,0.12,10,"{""compressibility"": 4, ""surface_tension"": 2, ""thermal_expansion"": 4}",partial
+IPP,176.388,0.00027300316704305773,0.0002723843343139849,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+IPP,201.619,0.030317698423501863,0.02563058362934071,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+IPP,226.85,0.0385399594002865,0.033818955648050986,surface_tension,1,0.04,1,"{""surface_tension"": 1}",partial
+PE,23.0,0.03627691311404307,0.034089394696306466,porosity,1,0.04,8,"{""porosity"": 8}",partial
+PE,25.0,0.0,0.0,compressibility;density;porosity;puncture_force;surface_tension;tensile_strength;thermal_expansion,7,0.7333333333333333,37,"{""compressibility"": 5, ""density"": 9, ""porosity"": 1, ""puncture_force"": 8, ""surface_tension"": 4, ""tensile_strength"": 6, ""thermal_expansion"": 4}",partial
+PE,35.0,0.06364013789968276,0.058432516822159594,compressibility;density;surface_tension;tensile_strength;thermal_expansion,5,0.42666666666666664,22,"{""compressibility"": 4, ""density"": 7, ""surface_tension"": 3, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,45.0,0.09371286501936607,0.08318545715732711,compressibility;density;surface_tension;tensile_strength;thermal_expansion,5,0.42666666666666664,22,"{""compressibility"": 4, ""density"": 7, ""surface_tension"": 3, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,50.231,0.03455587535023771,0.033100322525566356,surface_tension,1,0.04,4,"{""surface_tension"": 4}",partial
+PE,55.0,0.17121945264078522,0.1511742586204822,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion,6,0.6933333333333334,27,"{""compressibility"": 4, ""density"": 8, ""puncture_force"": 3, ""surface_tension"": 4, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,60.0,0.0,0.0,thermal_shrinkage,1,0.26666666666666666,1,"{""thermal_shrinkage"": 1}",partial
+PE,65.0,0.12317357516564327,0.11088205819026757,compressibility;density;surface_tension;tensile_strength;thermal_expansion,5,0.42666666666666664,22,"{""compressibility"": 4, ""density"": 7, ""surface_tension"": 3, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,75.0,0.24045942225109523,0.21547799750364993,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion,6,0.6933333333333334,27,"{""compressibility"": 4, ""density"": 8, ""puncture_force"": 3, ""surface_tension"": 4, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,75.463,0.03626768321713599,0.03488993593020046,surface_tension,1,0.04,4,"{""surface_tension"": 4}",partial
+PE,85.0,0.1545825053726516,0.1415353332996508,compressibility;density;surface_tension;tensile_strength;thermal_expansion,5,0.42666666666666664,22,"{""compressibility"": 4, ""density"": 7, ""surface_tension"": 3, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,90.0,0.47479876013022426,0.42427588252668175,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion;thermal_shrinkage,7,0.96,55,"{""compressibility"": 8, ""density"": 16, ""puncture_force"": 4, ""surface_tension"": 8, ""tensile_strength"": 6, ""thermal_expansion"": 8, ""thermal_shrinkage"": 5}",partial
+PE,100.0,0.17606085038260472,0.16338938480824108,compressibility;density;surface_tension;tensile_strength;thermal_expansion,5,0.42666666666666664,22,"{""compressibility"": 4, ""density"": 7, ""surface_tension"": 3, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,100.694,0.039943389262038664,0.03856278580152402,surface_tension,1,0.04,4,"{""surface_tension"": 4}",partial
+PE,105.0,0.26558466104085854,0.24604711524842984,thermal_shrinkage,1,0.26666666666666666,5,"{""thermal_shrinkage"": 5}",partial
+PE,110.0,0.3115297183057704,0.28145700177733046,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion,6,0.6933333333333334,27,"{""compressibility"": 4, ""density"": 8, ""puncture_force"": 3, ""surface_tension"": 4, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,115.0,0.266665614541207,0.2613816865567591,thermal_shrinkage,1,0.26666666666666666,5,"{""thermal_shrinkage"": 5}",partial
+PE,120.0,0.657231392773716,0.6151393676766762,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion;thermal_shrinkage,7,0.96,31,"{""compressibility"": 4, ""density"": 8, ""puncture_force"": 2, ""surface_tension"": 4, ""tensile_strength"": 4, ""thermal_expansion"": 4, ""thermal_shrinkage"": 5}",partial
+PE,125.925,0.03999953883205899,0.03946752968099185,surface_tension,1,0.04,4,"{""surface_tension"": 4}",partial
+PE,130.0,0.6255364505820311,0.5936527924298266,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion;thermal_shrinkage,7,0.96,55,"{""compressibility"": 8, ""density"": 16, ""puncture_force"": 4, ""surface_tension"": 8, ""tensile_strength"": 6, ""thermal_expansion"": 8, ""thermal_shrinkage"": 5}",partial
+PE,140.0,0.6457203925117658,0.6059350852526749,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion;thermal_shrinkage,7,0.96,32,"{""compressibility"": 4, ""density"": 8, ""puncture_force"": 3, ""surface_tension"": 4, ""tensile_strength"": 4, ""thermal_expansion"": 4, ""thermal_shrinkage"": 5}",partial
+PE,150.0,0.4168030474415022,0.3742248840368789,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion,6,0.6933333333333334,27,"{""compressibility"": 4, ""density"": 8, ""puncture_force"": 3, ""surface_tension"": 4, ""tensile_strength"": 4, ""thermal_expansion"": 4}",partial
+PE,151.156,0.039999907205365115,0.03963134834997898,surface_tension,1,0.04,4,"{""surface_tension"": 4}",partial
+PE,160.0,0.42121556712987673,0.3787085855525649,compressibility;density;puncture_force;surface_tension;tensile_strength;thermal_expansion,6,0.6933333333333334,52,"{""compressibility"": 8, ""density"": 16, ""puncture_force"": 6, ""surface_tension"": 8, ""tensile_strength"": 6, ""thermal_expansion"": 8}",partial
+PE,176.388,0.03996378986704623,0.0390835068729458,surface_tension,1,0.04,4,"{""surface_tension"": 4}",partial
+PE,201.619,0.03997831532514447,0.03922533183395748,surface_tension,1,0.04,4,"{""surface_tension"": 4}",partial
+PE,226.85,0.039999995242561606,0.039775469267063074,compressibility;density;surface_tension,3,0.12,14,"{""compressibility"": 5, ""density"": 5, ""surface_tension"": 4}",partial
+PE/PP,23.0,0.03396357786430485,0.031598777768974594,porosity,1,0.04,41,"{""porosity"": 41}",partial
+PE/PP,25.0,0.0,0.0,porosity,1,0.04,1,"{""porosity"": 1}",partial
+PP,23.0,0.0,0.0,porosity,1,0.04,1,"{""porosity"": 1}",partial
+PP,90.0,0.0,0.0,thermal_shrinkage,1,0.26666666666666666,1,"{""thermal_shrinkage"": 1}",partial
+PP,105.0,0.16608388197736784,0.14939178879062787,thermal_shrinkage,1,0.26666666666666666,5,"{""thermal_shrinkage"": 5}",partial
+PP,115.0,0.2422921272732949,0.22123085263757644,thermal_shrinkage,1,0.26666666666666666,5,"{""thermal_shrinkage"": 5}",partial
+PP,120.0,0.22408108001983282,0.19529970310668135,thermal_shrinkage,1,0.26666666666666666,5,"{""thermal_shrinkage"": 5}",partial
+PP,150.0,0.2666666666649947,0.26547753374589617,thermal_shrinkage,1,0.26666666666666666,5,"{""thermal_shrinkage"": 5}",partial

@@ -1,0 +1,8 @@
+{
+  "revision": "728a770632abca6363ca64feda6d908eca1e0e56",
+  "sha256": "7dff50eb23b92c6d3320091c9fae0e878ff8919b73aacd0457495c01f9e36efe",
+  "table_file": "728a770632abca6363ca64feda6d908eca1e0e56_property_values_wide.csv",
+  "guide_sha256": "f007e0ba786463ddeebfb6e11fdb0360421d55e967654d1dafed5b74702a6f7a",
+  "local_dataset_sha256": "d34d2fbeb0cd333ca91407a922d3fe835f55e00b44d5144e78bfc85de0c280ae",
+  "puncture_sha256": "62edede7137297ffed46c8890c29234dfd6970516dcba8e49671849bc8736a66"
+}
