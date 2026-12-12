@@ -1,0 +1,182 @@
+[
+  {
+    "name": "thickness_micrometer",
+    "property": "thickness",
+    "unit": "um",
+    "include": "micrometer|thickness gauge|micro.?thickness|JIS\\s*K\\s*7130",
+    "exclude": "thickness.normalized|coating thickness",
+    "range": [
+      0.1,
+      1000
+    ]
+  },
+  {
+    "name": "porosity_gravimetric",
+    "property": "porosity",
+    "unit": "%",
+    "include": "porosity.*(?:density|weight|mass)|(?:density|weight|mass).*porosity",
+    "exclude": "mercury|intrusion",
+    "range": [
+      0,
+      100
+    ]
+  },
+  {
+    "name": "tensile_strength_MD_ASTM_D882_speed50mm_min_width10mm_gauge50mm",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      2000
+    ],
+    "direction": "MD",
+    "require": [
+      "(?<![0-9])50\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "tensile_strength_MD_ASTM_D882_speed100mm_min_width10mm_gauge50mm",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      2000
+    ],
+    "direction": "MD",
+    "require": [
+      "(?<![0-9])100\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "tensile_strength_TD_ASTM_D882_speed50mm_min_width10mm_gauge50mm",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      2000
+    ],
+    "direction": "TD",
+    "require": [
+      "(?<![0-9])50\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "tensile_strength_TD_ASTM_D882_speed100mm_min_width10mm_gauge50mm",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      2000
+    ],
+    "direction": "TD",
+    "require": [
+      "(?<![0-9])100\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "elongation_MD_ASTM_D882_speed50mm_min_width10mm_gauge50mm",
+    "property": "elongation",
+    "unit": "%",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      5000
+    ],
+    "direction": "MD",
+    "require": [
+      "(?<![0-9])50\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "elongation_MD_ASTM_D882_speed100mm_min_width10mm_gauge50mm",
+    "property": "elongation",
+    "unit": "%",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      5000
+    ],
+    "direction": "MD",
+    "require": [
+      "(?<![0-9])100\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "elongation_TD_ASTM_D882_speed50mm_min_width10mm_gauge50mm",
+    "property": "elongation",
+    "unit": "%",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      5000
+    ],
+    "direction": "TD",
+    "require": [
+      "(?<![0-9])50\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "elongation_TD_ASTM_D882_speed100mm_min_width10mm_gauge50mm",
+    "property": "elongation",
+    "unit": "%",
+    "include": "ASTM\\s*D\\s*882",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      5000
+    ],
+    "direction": "TD",
+    "require": [
+      "(?<![0-9])100\\s*mm\\s*/\\s*min",
+      "(?:width|wide)[^.;]{0,20}\\b10\\s*mm|10\\s*mm[^.;]{0,20}(?:width|wide)",
+      "(?:gauge|grip|chuck)[^.;]{0,30}\\b50\\s*mm|50\\s*mm[^.;]{0,30}(?:gauge|grip|chuck)"
+    ]
+  },
+  {
+    "name": "puncture_JIS_Z1707",
+    "property": "puncture_force",
+    "unit": "N",
+    "include": "JIS\\s*Z\\s*1707",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      1000
+    ]
+  },
+  {
+    "name": "gurley_JIS_P8117",
+    "property": "gurley_time",
+    "unit": "s",
+    "include": "JIS\\s*P\\s*8117",
+    "exclude": "(?!)",
+    "range": [
+      0,
+      100000
+    ]
+  }
+]

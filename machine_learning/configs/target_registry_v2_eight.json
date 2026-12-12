@@ -1,0 +1,98 @@
+[
+  {
+    "name": "thickness_micrometer",
+    "property": "thickness",
+    "unit": "um",
+    "include": "micrometer|thickness gauge|micro.?thickness|JIS\\s*K\\s*7130",
+    "exclude": "thickness.normalized|coating thickness|sheet thickness|precursor thickness|cast sheet",
+    "range": [
+      0.1,
+      1000
+    ]
+  },
+  {
+    "name": "porosity_gravimetric",
+    "property": "porosity",
+    "unit": "%",
+    "include": "porosity.*(?:density|weight|mass)|(?:density|weight|mass).*porosity",
+    "exclude": "mercury|intrusion",
+    "range": [
+      0,
+      100
+    ]
+  },
+  {
+    "name": "pore_size_mean_reported",
+    "property": "pore_size",
+    "unit": "um",
+    "include": "(?:average|mean)\\s+(?:flow\\s+)?pore\\s+(?:size|diameter)",
+    "exclude": "maximum pore|long pore|long diameter|slit|front surface|back surface|middle section",
+    "range": [
+      0.0001,
+      100
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "puncture_force_reported",
+    "property": "puncture_force",
+    "unit": "N",
+    "include": "puncture",
+    "exclude": "thickness.normalized|per unit thickness|N/um|gf/um",
+    "range": [
+      0.001,
+      1000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "gurley_time_reported",
+    "property": "gurley_time",
+    "unit": "s",
+    "include": "gurley",
+    "exclude": "thermal gurley|melt.down|shutdown",
+    "range": [
+      0.001,
+      100000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "tensile_strength_MD_reported",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "direction": "MD",
+    "include": "tensile",
+    "exclude": "modulus|yield strength",
+    "range": [
+      0.001,
+      2000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "elongation_MD_reported",
+    "property": "elongation",
+    "unit": "%",
+    "direction": "MD",
+    "include": "elongation",
+    "exclude": "elastic recovery|yield elongation",
+    "range": [
+      0.001,
+      5000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "shutdown_temperature_reported",
+    "property": "shutdown_temperature",
+    "unit": "C",
+    "include": "shutdown",
+    "exclude": "(?!)",
+    "range": [
+      40,
+      250
+    ],
+    "protocol_scope": "source-reported shutdown threshold; test protocols may vary across sources; exploratory pooling"
+  }
+]

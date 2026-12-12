@@ -1,0 +1,562 @@
+[
+  {
+    "name": "air_permeability_time_reported",
+    "property": "air_permeability_time",
+    "unit": "s",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "area_specific_resistance_reported",
+    "property": "area_specific_resistance",
+    "unit": "ohm m2",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "basis_weight_reported",
+    "property": "basis_weight",
+    "unit": "g/m2",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "compression_recovery_reported",
+    "property": "compression_recovery",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "contact_angle_reported",
+    "property": "contact_angle",
+    "unit": "deg",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "crystallinity_reported",
+    "property": "crystallinity",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "density_reported",
+    "property": "density",
+    "unit": "kg/m3",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "electrical_resistance_reported",
+    "property": "electrical_resistance",
+    "unit": "ohm",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "electrolyte_uptake_reported",
+    "property": "electrolyte_uptake",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "elongation_DD_reported",
+    "property": "elongation",
+    "unit": "%",
+    "direction": "DD",
+    "include": "elongation",
+    "exclude": "elastic recovery|yield elongation",
+    "range": [
+      0.001,
+      5000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "elongation_MD_reported",
+    "property": "elongation",
+    "unit": "%",
+    "direction": "MD",
+    "include": "elongation",
+    "exclude": "elastic recovery|yield elongation",
+    "range": [
+      0.001,
+      5000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "elongation_TD_reported",
+    "property": "elongation",
+    "unit": "%",
+    "direction": "TD",
+    "include": "elongation",
+    "exclude": "elastic recovery|yield elongation",
+    "range": [
+      0.001,
+      5000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "elongation_unspecified_reported",
+    "property": "elongation",
+    "unit": "%",
+    "direction": "unspecified",
+    "include": "elongation",
+    "exclude": "elastic recovery|yield elongation",
+    "range": [
+      0.001,
+      5000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "gurley_time_reported",
+    "property": "gurley_time",
+    "unit": "s",
+    "include": "gurley",
+    "exclude": "thermal gurley|melt.down|shutdown",
+    "range": [
+      0.001,
+      100000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "heat_flow_reported",
+    "property": "heat_flow",
+    "unit": "W",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "ionic_conductivity_reported",
+    "property": "ionic_conductivity",
+    "unit": "S/m",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "linear_thermal_expansion_coefficient_reported",
+    "property": "linear_thermal_expansion_coefficient",
+    "unit": "1/K",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "mass_specific_heat_flow_reported",
+    "property": "mass_specific_heat_flow",
+    "unit": "W/kg",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "maximum_compression_strain_reported",
+    "property": "maximum_compression_strain",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "meltdown_temperature_reported",
+    "property": "meltdown_temperature",
+    "unit": "C",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "melting_temperature_reported",
+    "property": "melting_temperature",
+    "unit": "C",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "packing_density_reported",
+    "property": "packing_density",
+    "unit": "kg/m3",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "polymer_self_diffusion_coefficient_reported",
+    "property": "polymer_self_diffusion_coefficient",
+    "unit": "m2/s",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "pore_size_mean_reported",
+    "property": "pore_size",
+    "unit": "um",
+    "include": "(?:average|mean)\\s+(?:flow\\s+)?pore\\s+(?:size|diameter)",
+    "exclude": "maximum pore|long pore|long diameter|slit|front surface|back surface|middle section",
+    "range": [
+      0.0001,
+      100
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "porosity_gravimetric",
+    "property": "porosity",
+    "unit": "%",
+    "include": "porosity.*(?:density|weight|mass)|(?:density|weight|mass).*porosity",
+    "exclude": "mercury|intrusion",
+    "range": [
+      0,
+      100
+    ]
+  },
+  {
+    "name": "puncture_force_reported",
+    "property": "puncture_force",
+    "unit": "N",
+    "include": "puncture",
+    "exclude": "thickness.normalized|per unit thickness|N/um|gf/um",
+    "range": [
+      0.001,
+      1000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "residual_compression_strain_reported",
+    "property": "residual_compression_strain",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "shear_viscosity_reported",
+    "property": "shear_viscosity",
+    "unit": "Pa s",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "shutdown_response_time_reported",
+    "property": "shutdown_response_time",
+    "unit": "s",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "shutdown_temperature_reported",
+    "property": "shutdown_temperature",
+    "unit": "C",
+    "include": "shutdown",
+    "exclude": "(?!)",
+    "range": [
+      40,
+      250
+    ],
+    "protocol_scope": "source-reported shutdown threshold; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "specific_heat_capacity_reported",
+    "property": "specific_heat_capacity",
+    "unit": "J/(kg K)",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "specific_volume_reported",
+    "property": "specific_volume",
+    "unit": "cm3/g",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "sta_mass_change_reported",
+    "property": "sta_mass_change",
+    "unit": "kg",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "sta_mass_percent_reported",
+    "property": "sta_mass_percent",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "surface_tension_reported",
+    "property": "surface_tension",
+    "unit": "mN/m",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "tensile_strength_MD_reported",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "direction": "MD",
+    "include": "tensile",
+    "exclude": "modulus|yield strength",
+    "range": [
+      0.001,
+      2000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "tensile_strength_TD_reported",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "direction": "TD",
+    "include": "tensile",
+    "exclude": "modulus|yield strength",
+    "range": [
+      0.001,
+      2000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "tensile_strength_unspecified_reported",
+    "property": "tensile_strength",
+    "unit": "MPa",
+    "direction": "unspecified",
+    "include": "tensile",
+    "exclude": "modulus|yield strength",
+    "range": [
+      0.001,
+      2000
+    ],
+    "protocol_scope": "source-reported; test protocols may vary across sources; exploratory pooling"
+  },
+  {
+    "name": "thermal_conductivity_reported",
+    "property": "thermal_conductivity",
+    "unit": "W/(m K)",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "thermal_expansion_strain_reported",
+    "property": "thermal_expansion_strain",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "thermal_shrinkage_MD_reported",
+    "property": "thermal_shrinkage",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only",
+    "direction": "MD"
+  },
+  {
+    "name": "thermal_shrinkage_TD_reported",
+    "property": "thermal_shrinkage",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only",
+    "direction": "TD"
+  },
+  {
+    "name": "thermal_shrinkage_unspecified_reported",
+    "property": "thermal_shrinkage",
+    "unit": "%",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only",
+    "direction": "unspecified"
+  },
+  {
+    "name": "thickness_micrometer",
+    "property": "thickness",
+    "unit": "um",
+    "include": "micrometer|thickness gauge|micro.?thickness|JIS\\s*K\\s*7130",
+    "exclude": "thickness.normalized|coating thickness|sheet thickness|precursor thickness|cast sheet",
+    "range": [
+      0.1,
+      1000
+    ]
+  },
+  {
+    "name": "tortuosity_reported",
+    "property": "tortuosity",
+    "unit": "1",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  },
+  {
+    "name": "volumetric_heat_capacity_reported",
+    "property": "volumetric_heat_capacity",
+    "unit": "J/(m3 K)",
+    "include": ".",
+    "exclude": "(?!)",
+    "range": [
+      -1000000000000.0,
+      1000000000000.0
+    ],
+    "protocol_scope": "source-reported; heterogeneous protocols; exploratory pooling; canonical unit and sample-scope checks only"
+  }
+]

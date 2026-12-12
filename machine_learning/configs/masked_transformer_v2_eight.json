@@ -1,0 +1,23 @@
+{
+  "input": "../../datasets/evidence/master_observations.csv",
+  "output": "../reports/v2_eight",
+  "registry": "target_registry_v2_eight.json",
+  "split_seed": 42,
+  "minimum_counts": {
+    "train": 50,
+    "validation": 10,
+    "test": 10
+  },
+  "device": "auto",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "epochs": 100,
+  "patience": 12,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "bootstrap_samples": 500,
+  "minimum_targets": 8
+}
